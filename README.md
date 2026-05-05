@@ -72,10 +72,8 @@ Model:
 - pip install pandas numpy seaborn matplotlib scikit-learn imbalanced-learn
 - jupyter notebook
 
-📌 Notlar
--Veri seti yüksek derecede dengesizdir
--Anomali tespiti için özel yaklaşım uygulanmıştır
--SMOTE bu projede kullanılmamıştır (unsupervised yaklaşım nedeniyle)
-- Dolandırıcılık işlemlerinin önemli bir kısmını tespit eder
-- Finansal kaybı azaltır
-- Yanlış alarm maliyeti analiz edilmiştir
+## 📌 Notlar
+- Veri seti yüksek derecede dengesizdir
+- Anomali tespiti için özel yaklaşım uygulanmıştır
+- SMOTE bu projede kullanılmamıştır (unsupervised yaklaşım nedeniyle)
+
